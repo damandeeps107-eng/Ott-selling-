@@ -1,0 +1,8 @@
+{
+  "name": "StreamVerse Premium",
+  "description": "Ultra premium OTT subscription platform offering instant 4K access, premium accounts, and trusted service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
